@@ -3,4 +3,5 @@
 Koncepcja gry Korsarze-PC
 
 16.11.2017
+
 Stworzenie GUI
