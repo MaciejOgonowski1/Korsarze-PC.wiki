@@ -1,1 +1,1 @@
-Projekt gra Korsarze-PC.
+Projekt gry Korsarze-PC.
