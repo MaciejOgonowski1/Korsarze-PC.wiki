@@ -1,1 +1,1 @@
-![KorsarzeApp](https://github.com/newton330/Korsarze/blob/master1/main.png)
+![KorsarzeApp](https://github.com/MaciejOgonowski1/Korsarze-PC/blob/master/zpjjSprawozdanie.pdf)
