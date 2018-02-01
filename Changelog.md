@@ -8,4 +8,4 @@ Stworzenie GUI
 
 1.02.2018
 
-Ukończenie algorytmy i komunikacji
+Ukończenie algorytmu i komunikacji
