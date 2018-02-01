@@ -1,4 +1,4 @@
-Projekt gry Korsarze-PC.
+##Projekt gry Korsarze-PC##
 
 ![KorsarzeApp](https://github.com/newton330/Korsarze/blob/master1/main.png)
 
